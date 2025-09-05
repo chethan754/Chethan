@@ -25,7 +25,7 @@ I enjoy working across the stack – from **Java backend APIs** to **React front
 ---
 
 ### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com)  
+- **LinkedIn:**(https://www.linkedin.com/in/nadagouni-chethan-2778b532b/) 
 - **Email:** nchethan2004@gmail.com  
 
 ---
